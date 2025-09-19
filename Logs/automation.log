@@ -1,0 +1,34 @@
+12:44:40.173 [main] INFO  testCases.RegistrationTest - *****completRegistration started*******
+12:44:40.397 [main] INFO  testCases.RegistrationTest - myaccount was clicked
+12:44:41.461 [main] INFO  testCases.RegistrationTest - providing customer details
+12:44:43.039 [main] INFO  testCases.RegistrationTest - completRegistration Excution finished
+12:44:47.896 [main] INFO  testCases.LoginTest - My test case excution has been started
+12:44:48.659 [main] INFO  testCases.LoginTest - excution was click in myaccount
+12:44:50.000 [main] INFO  testCases.LoginTest - login credentials has been entered
+12:44:50.003 [main] INFO  testCases.LoginTest - Excution has been completed
+12:44:56.415 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:44:57.880 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:44:57.886 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:44:59.631 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:44:59.643 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:45:01.346 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:45:01.358 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:45:04.290 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:01:39.642 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+18:02:26.637 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\grouping.xml
+
+18:21:37.231 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\crossbrowsetestingr.xml
+
+13:24:59.759 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+11:21:07.972 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+11:21:54.089 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\crossbrowsetestingr.xml
+

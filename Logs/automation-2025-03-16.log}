@@ -1,0 +1,67 @@
+18:11:42.075 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:14:33.410 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+18:14:39.511 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:14:41.025 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:14:41.066 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:14:42.814 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:14:42.837 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:14:44.888 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:14:44.918 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:14:46.141 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:19:32.690 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+18:19:41.822 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:19:43.975 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:19:44.011 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:19:45.260 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:19:45.267 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:19:46.957 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:19:46.963 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:19:49.029 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:21:29.192 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+18:21:38.297 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:21:39.897 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:21:39.955 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:21:41.561 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:21:41.574 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:21:43.431 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:21:43.439 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:21:45.826 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:23:07.043 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\master.xml
+
+18:23:15.114 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:23:17.056 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:23:17.097 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:23:18.483 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:23:18.497 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:23:20.205 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:23:20.221 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:23:21.961 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:38:45.089 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\grouping.xml
+
+12:38:51.322 [main] INFO  testCases.RegistrationTest - *****completRegistration started*******
+12:38:53.298 [main] INFO  testCases.RegistrationTest - myaccount was clicked
+12:38:54.345 [main] INFO  testCases.RegistrationTest - providing customer details
+12:38:56.130 [main] INFO  testCases.RegistrationTest - completRegistration Excution finished
+12:39:00.692 [main] INFO  testCases.LoginTest - My test case excution has been started
+12:39:01.686 [main] INFO  testCases.LoginTest - excution was click in myaccount
+12:39:03.651 [main] INFO  testCases.LoginTest - login credentials has been entered
+12:39:03.651 [main] INFO  testCases.LoginTest - Excution has been completed
+12:39:10.014 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:39:11.934 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:39:11.946 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:39:13.592 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:39:13.600 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:39:15.302 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:39:15.312 [main] INFO  testCases.DataDriverTestCase - data driven excution has been started
+12:39:16.791 [main] INFO  testCases.DataDriverTestCase - Excution has been completed
+12:44:34.233 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\grouping.xml
+

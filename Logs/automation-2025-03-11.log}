@@ -1,0 +1,54 @@
+16:04:47.783 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\crossbrowsetestingr.xml
+
+16:04:53.228 [TestNG-tests-1] INFO  testCases.RegistrationTest - *****completRegistration started*******
+16:04:54.969 [TestNG-tests-1] INFO  testCases.RegistrationTest - myaccount was clicked
+16:04:56.004 [TestNG-tests-1] INFO  testCases.RegistrationTest - providing customer details
+16:04:57.529 [TestNG-tests-1] INFO  testCases.RegistrationTest - completRegistration Excution finished
+16:04:59.312 [TestNG-tests-2] INFO  testCases.RegistrationTest - *****completRegistration started*******
+16:05:06.063 [TestNG-tests-1] INFO  testCases.LoginTest - My test case excution has been started
+16:05:06.865 [TestNG-tests-1] INFO  testCases.LoginTest - excution was click in myaccount
+16:05:07.973 [TestNG-tests-1] INFO  testCases.LoginTest - login credentials has been entered
+16:05:07.973 [TestNG-tests-1] INFO  testCases.LoginTest - Excution has been completed
+16:05:09.063 [TestNG-tests-2] INFO  testCases.LoginTest - My test case excution has been started
+16:05:14.236 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:16.348 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:17.721 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:17.730 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:19.589 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:19.609 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:19.616 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:19.630 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:30.049 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:30.066 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:36.041 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:36.054 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:36.055 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:36.058 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+16:05:36.058 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+16:05:36.065 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:10:59.335 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Automation\Nov_2023\Final\crossbrowsetestingr.xml
+
+18:11:05.617 [TestNG-tests-2] INFO  testCases.RegistrationTest - *****completRegistration started*******
+18:11:07.171 [TestNG-tests-2] INFO  testCases.RegistrationTest - myaccount was clicked
+18:11:08.191 [TestNG-tests-2] INFO  testCases.RegistrationTest - providing customer details
+18:11:09.766 [TestNG-tests-2] INFO  testCases.RegistrationTest - completRegistration Excution finished
+18:11:11.418 [TestNG-tests-1] INFO  testCases.RegistrationTest - *****completRegistration started*******
+18:11:16.098 [TestNG-tests-1] INFO  testCases.LoginTest - My test case excution has been started
+18:11:18.445 [TestNG-tests-2] INFO  testCases.LoginTest - My test case excution has been started
+18:11:25.674 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:27.959 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:29.384 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:11:29.395 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:31.385 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:11:31.389 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:31.406 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:11:31.412 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:41.721 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:11:41.726 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:42.062 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:11:42.064 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - Excution has been completed
+18:11:42.064 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:42.075 [TestNG-tests-1] INFO  testCases.DataDriverTestCase - data driven excution has been started
+18:11:42.075 [TestNG-tests-2] INFO  testCases.DataDriverTestCase - Excution has been completed
